@@ -1,0 +1,16 @@
+﻿produto_id,produto,categoria,preco_lista,custo_unitario
+P01,Notebook Horizon,Computadores,3899,2690
+P02,Notebook Pulse,Computadores,5499,3790
+P03,Monitor 27 polegadas,Monitores,1399,860
+P04,Monitor ultrawide,Monitores,2499,1640
+P05,Teclado mecânico,Periféricos,349,145
+P06,Mouse sem fio,Periféricos,159,63
+P07,Headset Studio,Áudio,449,210
+P08,Caixa Bluetooth,Áudio,299,125
+P09,Webcam Full HD,Periféricos,249,109
+P10,Hub USB-C,Acessórios,189,72
+P11,SSD 1 TB,Armazenamento,499,310
+P12,SSD 512 GB,Armazenamento,289,167
+P13,Suporte de notebook,Acessórios,129,42
+P14,Carregador 65 W,Acessórios,199,81
+P15,Tablet Nova,Tablets,1899,1250
