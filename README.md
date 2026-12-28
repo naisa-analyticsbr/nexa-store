@@ -34,4 +34,5 @@ As metas só têm granularidade mensal por vendedor. No HTML, atingimento fica i
 ## Power BI e publicação
 
 Veja `POWER-BI.md` para importação, relacionamentos e medidas. O arquivo PBIX ainda não foi criado.
-Para publicar posteriormente como site estático no Render, use esta pasta como diretório publicado, sem build. O projeto está local e ainda não foi publicado ou enviado ao GitHub.
+Para publicar posteriormente como site estático no Render, use esta pasta como diretório publicado, sem build. O código está disponível no GitHub em https://github.com/naisa-analyticsbr/nexa-store. A publicação do dashboard no Render ainda está pendente.
+
