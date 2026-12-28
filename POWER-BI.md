@@ -1,7 +1,7 @@
 # Nexa Store no Power BI
 
 Este projeto usa somente dados simulados, sem vínculo com empresas ou pessoas reais.
-O arquivo PBIX ainda precisa ser construído no Power BI Desktop; este guia fornece o modelo e as medidas.
+[Baixe o relatório pronto para abrir no Power BI Desktop](powerbi/NexaStore-Portfolio-v3.pbix). Este guia documenta o modelo e as medidas.
 
 ## Importação e tipos
 

@@ -31,8 +31,12 @@ Receita líquida = receita bruta − desconto. Lucro bruto = receita líquida �
 
 As metas só têm granularidade mensal por vendedor. No HTML, atingimento fica indisponível quando há filtro por canal, categoria ou região, para evitar comparações com metas de outro escopo. Todos os filtros alteram os demais gráficos e a exportação. Limpar filtros restaura 2025.
 
-## Power BI e publicação
+## Demonstração e Power BI
 
-Veja `POWER-BI.md` para importação, relacionamentos e medidas. O arquivo PBIX ainda não foi criado.
-Para publicar posteriormente como site estático no Render, use esta pasta como diretório publicado, sem build. O código está disponível no GitHub em https://github.com/naisa-analyticsbr/nexa-store. A publicação do dashboard no Render ainda está pendente.
+- [Abrir dashboard interativo](https://nexa-store-ls2x.onrender.com/)
+- [Baixar a versão atual do Power BI](powerbi/NexaStore-Portfolio-v3.pbix)
+- [Consultar modelo e medidas DAX](POWER-BI.md)
 
+A versão Power BI tem duas páginas (Visão comercial e Produtos e rentabilidade), seis tabelas, cinco relacionamentos e dez medidas DAX. Cabeçalhos, valores das tabelas e rodapés foram centralizados na versão atual. Os dados estão incorporados no PBIX para exploração local no Power BI Desktop.
+
+A base é a mesma do site. Totais conferidos: receita líquida de R$ 15.249.690,65, 10.000 vendas e 13.386 unidades.
